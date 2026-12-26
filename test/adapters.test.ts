@@ -20,6 +20,8 @@ function project(files: Record<string, string | Buffer>): string {
   const dir = mkdtempSync(join(tmpdir(), "env-parity-"));
   dirs.push(dir);
   writeFileSync(join(dir, "index.js"), "export const x = 1;\n");
+  // Without its own, webpack takes the module type from a package.json above the temp folder.
+  writeFileSync(join(dir, "package.json"), '{ "type": "module" }\n');
   for (const [name, content] of Object.entries(files)) writeFileSync(join(dir, name), content);
   return dir;
 }
