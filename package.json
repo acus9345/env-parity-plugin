@@ -1,6 +1,6 @@
 {
   "name": "env-parity-plugin",
-  "version": "0.3.2",
+  "version": "0.3.3",
   "description": "Fail your Webpack, Rspack, Rollup, Rolldown, Astro or Next.js build or dev server when a variable from .env.example is missing or empty, or when your code reads one the example doesn't list. Catches server secrets in Next.js client components. Built on @acus9345/env-parity.",
   "keywords": [
     "env",
@@ -70,7 +70,7 @@
     "node": ">=20"
   },
   "dependencies": {
-    "@acus9345/env-parity": "^0.1.1"
+    "@acus9345/env-parity": "^0.1.2"
   },
   "peerDependencies": {
     "@rspack/core": ">=1.0.0",

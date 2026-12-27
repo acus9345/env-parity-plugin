@@ -2,6 +2,12 @@
 
 All notable changes to this project are documented here. This project follows [Semantic Versioning](https://semver.org/).
 
+## [0.3.3] - 2026-12-27
+
+### Changed
+
+- Needs `@acus9345/env-parity` 0.1.2: `KEY= # comment` counts as empty, values that end in a backslash no longer hide the variables after them, and `scan` finds `process.env?.X` and `import.meta.env?.X`.
+
 ## [0.3.2] - 2026-11-25
 
 ### Fixed
@@ -51,6 +57,7 @@ All notable changes to this project are documented here. This project follows [S
 - Options `example`, `failOn`, `allowEmpty`, `reportExtra`, `ignore`, `envDir`, `envFiles` and `mode`, validated with helpful errors.
 - Detection of UTF-16 and BOM-encoded env files.
 
+[0.3.3]: https://github.com/acus9345/env-parity-plugin/releases/tag/v0.3.3
 [0.3.1]: https://github.com/acus9345/env-parity-plugin/releases/tag/v0.3.1
 [0.2.0]: https://github.com/acus9345/env-parity-plugin/releases/tag/v0.2.0
 [0.1.0]: https://github.com/acus9345/env-parity-plugin/releases/tag/v0.1.0
